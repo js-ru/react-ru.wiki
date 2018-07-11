@@ -10,3 +10,6 @@
 
 - [ ] https://reactjs.org/docs/state-and-lifecycle.html
 - [ ] https://reactjs.org/docs/handling-events.html
+- [ ] https://reactjs.org/docs/forms.html
+- [ ] https://reactjs.org/docs/composition-vs-inheritance.html
+- [ ] https://reactjs.org/docs/components-and-props.html
