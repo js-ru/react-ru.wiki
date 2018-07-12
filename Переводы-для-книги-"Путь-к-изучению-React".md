@@ -13,3 +13,9 @@
 - [ ] https://reactjs.org/docs/forms.html
 - [ ] https://reactjs.org/docs/composition-vs-inheritance.html
 - [ ] https://reactjs.org/docs/components-and-props.html
+
+## Третья глава
+
+- [ ] https://reactjs.org/docs/react-component.html
+- [ ] https://reactjs.org/docs/conditional-rendering.html
+- [ ] https://reactjs.org/docs/events.html
