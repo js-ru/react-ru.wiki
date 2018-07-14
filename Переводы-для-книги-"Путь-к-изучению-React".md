@@ -19,3 +19,15 @@
 - [ ] https://reactjs.org/docs/react-component.html
 - [ ] https://reactjs.org/docs/conditional-rendering.html
 - [ ] https://reactjs.org/docs/events.html
+
+## Четвёртая глава
+
+- [ ] https://reactjs.org/docs/typechecking-with-proptypes.html
+
+## Пятая глава
+
+- [ ] https://reactjs.org/docs/refs-and-the-dom.html
+
+## Шестая глава
+
+- [ ] https://reactjs.org/docs/lifting-state-up.html
