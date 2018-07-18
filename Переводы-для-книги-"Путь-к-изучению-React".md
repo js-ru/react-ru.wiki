@@ -8,16 +8,16 @@
 
 ## Вторая глава
 
-- [ ] https://reactjs.org/docs/state-and-lifecycle.html
-- [ ] https://reactjs.org/docs/handling-events.html
-- [ ] https://reactjs.org/docs/forms.html
-- [ ] https://reactjs.org/docs/composition-vs-inheritance.html
-- [ ] https://reactjs.org/docs/components-and-props.html
+- [x] https://reactjs.org/docs/state-and-lifecycle.html
+- [x] https://reactjs.org/docs/handling-events.html
+- [x] https://reactjs.org/docs/forms.html
+- [x] https://reactjs.org/docs/composition-vs-inheritance.html
+- [x] https://reactjs.org/docs/components-and-props.html
 
 ## Третья глава
 
 - [ ] https://reactjs.org/docs/react-component.html
-- [ ] https://reactjs.org/docs/conditional-rendering.html
+- [x] https://reactjs.org/docs/conditional-rendering.html
 - [ ] https://reactjs.org/docs/events.html
 
 ## Четвёртая глава
